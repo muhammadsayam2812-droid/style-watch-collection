@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>style watch collection Premium Luxury Watch Collection</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. RESPONSIVE NAVIGATION BAR -->
+    <nav class="navbar">
+        <div class="nav-logo">style watch collection</div>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation">☰</button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home" class="nav-item active">Home</a></li>
+            <li><a href="#about" class="nav-item">About</a></li>
+            <li><a href="#collection" class="nav-item">Collection</a></li>
+            <li><a href="#reserve" class="nav-item">Reserve</a></li>
+        </ul>
+    </nav>
+
+    <!-- 2. PREMIUM SLIDER SECTION -->
+    <header id="home" class="slider-container">
+        <div class="slider">
+            <!-- Slide 1 -->
+            <div class="slide active-slide" style="background-image: linear-gradient(rgba(13,13,17,0.5), rgba(13,13,17,0.85)), url('https://images.unsplash.com/photo-1547996160-81dfa63595aa?auto=format&fit=crop&w=1600&q=80');">
+                <div class="slide-content">
+                    <span class="gold-tag">THE CHRONO SERIES</span>
+                    <h1>Timeless Precision</h1>
+                    <p>Engineered performance meets hand-assembled Swiss mastery.</p>
+                </div>
+            </div>
+            <!-- Slide 2 -->
+            <div class="slide" style="background-image: linear-gradient(rgba(13,13,17,0.5), rgba(13,13,17,0.85)), url('https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1600&q=80');">
+                <div class="slide-content">
+                    <span class="gold-tag">THE STEALTH EDITION</span>
+                    <h1>Minimalist Luxury</h1>
+                    <p>Sleek dark aesthetics crafted with ultra-durable carbon composite panels.</p>
+                </div>
+            </div>
+        </div>
+        <!-- Controls -->
+        <button class="slider-btn prev-btn" id="prevBtn">❮</button>
+        <button class="slider-btn next-btn" id="nextBtn">❯</button>
+    </header>
+
+    <!-- 3. AESTHETIC ABOUT SECTION WITH IMAGE -->
+    <section id="about" class="about-section">
+        <div class="about-container">
+            <div class="about-image-wrapper">
+                <img src="history-of-cartier-watches_0d22264d-44be-485c-9dc6-2e0862d6bcdc.webp" alt="Watchmaking Artistry" class="about-img">
+            </div>
+            <div class="about-text-wrapper">
+                <span class="gold-tag">OUR LEGACY</span>
+                <h2>watch collection</h2>
+                <p>watch is premium look and back stainless steel.</p>
+                <p>We build instruments not just to track time, but to serve as permanent symbols of personal milestones and architectural ambition.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. GALLERY WATCH COLLECTION SECTION -->
+    <section id="collection" class="collection-section">
+        <div class="section-header">
+            <span class="gold-tag">CURATED MASTERPIECES</span>
+            <h2>The Core Exhibition</h2>
+        </div>
+        <div class="grid-container">
+            <!-- Product Card 1 -->
+            <div class="card">
+                <div class="card-img-holder">
+                    <img src="all-brands-watch-collection.jpg" alt="premium">
+                </div>
+                <div class="card-info">
+                    <h3>Classic watch</h3>
+                    <p>watch is premium look and back stainless steel.</p>
+                    <button class="open-modal-btn" data-product="Vanguard Onyx Gold" data-specs="Caliber: V-102 Master | Power Reserve: 52 Hours | Bezel: 18k Champagne Gold | Strap: Hand-stitched Alligaton=Leather">buy now</button>
+                </div>
+            </div>
+            <!-- Product Card 2 -->
+            <div class="card">
+                <div class="card-img-holder">
+                    <img src="pexels-photo-190819.jpg" alt="premium">
+                </div>
+                <div class="card-info">
+                    <h3>Classic watch</h3>
+                    <p>watch is premium look and back stainless steel</p>
+                    <button class="open-modal-btn" data-product="Classic Stealth Steel" data-specs="Caliber: S-400 Dynamic | Power Reserve: 42 Hours | Bezel: Matte Ceramic Insert | Strap: Surgical Stainless Mesh">buy now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. REGEX VALIDATION REGISTRATION FORM -->
+    <section id="reserve" class="form-section">
+        <div class="form-card">
+            <h2>Join The Private Registry</h2>
+            <p>Enter your details below to request priority allocations for future batch drops.</p>
+            <form id="registrationForm" novalidate>
+                <div class="input-group">
+                    <label for="fullName">Full Name</label>
+                    <input type="text" id="fullName" placeholder="Alexander Vance">
+                    <span class="error-msg" id="nameError">Name must contain letters only (minimum 3 characters).</span>
+                </div>
+                
+                <div class="input-group">
+                    <label for="email">Private Email Address</label>
+                    <input type="email" id="email" placeholder="vance@luxury.com">
+                    <span class="error-msg" id="emailError">Please enter a valid cryptographic email path sequence.</span>
+                </div>
+
+                <div class="input-group">
+                    <label for="phone">Contact Mobile Number</label>
+                    <input type="tel" id="phone" placeholder="9876543210">
+                    <span class="error-msg" id="phoneError">A valid 10-digit mobile sequence is mandatory.</span>
+                </div>
+
+                <button type="submit" class="submit-btn">Submit Allocation Form</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- POP-UP OVERLAY DETAILS MODAL -->
+    <div class="modal-overlay" id="productModal">
+        <div class="modal-box">
+            <button class="close-modal-btn" id="closeModalBtn">&times;</button>
+            <span class="gold-tag">SPECIFICATION DATA SHEET</span>
+            <h3 id="modalTitle">Product Specs</h3>
+            <div class="divider-line"></div>
+            <p id="modalBody">Details loading...</p>
+        </div>
+    </div>
+
+    <!-- FLOATING AI CHATBOT SYSTEM -->
+    <div class="chatbot-container minimized" id="chatbot">
+        <div class="chat-header" id="chatHeader">
+            <div class="chat-title-status">
+                <span class="status-dot"></span>
+                <span>Horology AI Assistant</span>
+            </div>
+            <span class="chat-toggle-icon">▲</span>
+        </div>
+        <div class="chat-body" id="chatBody">
+            <div class="chat-message bot-msg">Welcome to Vanguard Intelligence. Ask me details regarding mechanical calibers or shipping protection.</div>
+        </div>
+        <div class="chat-footer">
+            <input type="text" id="chatInput" placeholder="Ask about movements...">
+            <button id="sendChatBtn">Send</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
